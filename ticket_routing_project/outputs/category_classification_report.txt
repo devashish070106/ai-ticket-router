@@ -1,0 +1,13 @@
+Task: Category (team)
+Model: LinearSVC
+
+                  precision    recall  f1-score   support
+
+ Billing & Sales      0.932     0.682     0.788       422
+Customer Service      0.725     0.498     0.590       693
+ Human Resources      0.946     0.500     0.654        70
+       Technical      0.807     0.948     0.872      2083
+
+        accuracy                          0.809      3268
+       macro avg      0.853     0.657     0.726      3268
+    weighted avg      0.809     0.809     0.797      3268

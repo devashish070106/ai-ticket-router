@@ -1,0 +1,23 @@
+{
+  "task": "Priority (urgency)",
+  "target_column": "priority_binary",
+  "chosen_model": "LinearSVC",
+  "cv_accuracy_by_model": {
+    "LogisticRegression": 0.7358840278906212,
+    "LinearSVC": 0.7494269307860811,
+    "ComplementNB": 0.6962513626398285,
+    "RandomForest": 0.7395566131403969
+  },
+  "tuned_best_params": {
+    "estimator__C": 8.0
+  },
+  "tuned_cv_accuracy": 0.7499622742752919,
+  "test_macro_f1": 0.7494856453253989,
+  "test_accuracy": 0.7714198286413708,
+  "classes": [
+    "high",
+    "not_high"
+  ],
+  "n_train": 13070,
+  "n_test": 3268
+}

@@ -1,0 +1,11 @@
+Task: Priority (urgency)
+Model: LinearSVC
+
+              precision    recall  f1-score   support
+
+        high      0.753     0.612     0.675      1269
+    not_high      0.780     0.872     0.824      1999
+
+    accuracy                          0.771      3268
+   macro avg      0.766     0.742     0.749      3268
+weighted avg      0.769     0.771     0.766      3268

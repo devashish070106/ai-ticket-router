@@ -1,0 +1,11 @@
+Task: Sentiment
+Model: LinearSVC
+
+              precision    recall  f1-score   support
+
+    negative      0.862     0.818     0.839       674
+    positive      0.953     0.966     0.960      2594
+
+    accuracy                          0.935      3268
+   macro avg      0.908     0.892     0.899      3268
+weighted avg      0.934     0.935     0.935      3268

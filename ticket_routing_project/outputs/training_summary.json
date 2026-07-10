@@ -1,0 +1,73 @@
+{
+  "category": {
+    "task": "Category (team)",
+    "target_column": "queue_group",
+    "chosen_model": "LinearSVC",
+    "cv_accuracy_by_model": {
+      "LogisticRegression": 0.7580716717111651,
+      "LinearSVC": 0.7817907551460664,
+      "ComplementNB": 0.6971692147688976,
+      "RandomForest": 0.7421580372057139
+    },
+    "tuned_best_params": {
+      "estimator__C": 8.0
+    },
+    "tuned_cv_accuracy": 0.7821730881540593,
+    "test_macro_f1": 0.7261431470395028,
+    "test_accuracy": 0.8087515299877601,
+    "classes": [
+      "Billing & Sales",
+      "Customer Service",
+      "Human Resources",
+      "Technical"
+    ],
+    "n_train": 13070,
+    "n_test": 3268
+  },
+  "priority": {
+    "task": "Priority (urgency)",
+    "target_column": "priority_binary",
+    "chosen_model": "LinearSVC",
+    "cv_accuracy_by_model": {
+      "LogisticRegression": 0.7358840278906212,
+      "LinearSVC": 0.7494269307860811,
+      "ComplementNB": 0.6962513626398285,
+      "RandomForest": 0.7395566131403969
+    },
+    "tuned_best_params": {
+      "estimator__C": 8.0
+    },
+    "tuned_cv_accuracy": 0.7499622742752919,
+    "test_macro_f1": 0.7494856453253989,
+    "test_accuracy": 0.7714198286413708,
+    "classes": [
+      "high",
+      "not_high"
+    ],
+    "n_train": 13070,
+    "n_test": 3268
+  },
+  "sentiment": {
+    "task": "Sentiment",
+    "target_column": "sentiment",
+    "chosen_model": "LinearSVC",
+    "cv_accuracy_by_model": {
+      "LogisticRegression": 0.9188981924600679,
+      "LinearSVC": 0.9308337652120907,
+      "ComplementNB": 0.8552407740756688,
+      "RandomForest": 0.8835493816037143
+    },
+    "tuned_best_params": {
+      "estimator__C": 2.0
+    },
+    "tuned_cv_accuracy": 0.9314457895737759,
+    "test_macro_f1": 0.8994505379933124,
+    "test_accuracy": 0.9354345165238678,
+    "classes": [
+      "negative",
+      "positive"
+    ],
+    "n_train": 13070,
+    "n_test": 3268
+  }
+}

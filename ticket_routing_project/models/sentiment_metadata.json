@@ -1,0 +1,23 @@
+{
+  "task": "Sentiment",
+  "target_column": "sentiment",
+  "chosen_model": "LinearSVC",
+  "cv_accuracy_by_model": {
+    "LogisticRegression": 0.9188981924600679,
+    "LinearSVC": 0.9308337652120907,
+    "ComplementNB": 0.8552407740756688,
+    "RandomForest": 0.8835493816037143
+  },
+  "tuned_best_params": {
+    "estimator__C": 2.0
+  },
+  "tuned_cv_accuracy": 0.9314457895737759,
+  "test_macro_f1": 0.8994505379933124,
+  "test_accuracy": 0.9354345165238678,
+  "classes": [
+    "negative",
+    "positive"
+  ],
+  "n_train": 13070,
+  "n_test": 3268
+}
